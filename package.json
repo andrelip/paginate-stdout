@@ -1,0 +1,18 @@
+{
+  "name": "@command-executor/mcp",
+  "version": "1.0.0",
+  "description": "MCP server for executing shell commands with pagination support",
+  "main": "command_executor_mcp.py",
+  "bin": {
+    "command-executor-mcp": "./run_server.py"
+  },
+  "scripts": {
+    "start": "python command_executor_mcp.py"
+  },
+  "keywords": ["mcp", "command", "executor"],
+  "author": "",
+  "license": "MIT",
+  "mcp": {
+    "type": "stdio"
+  }
+}
